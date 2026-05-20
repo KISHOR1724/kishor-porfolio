@@ -129,7 +129,7 @@ export default function SplashScreen() {
           end={{ x: 1, y: 1 }}
           style={styles.logo}
         >
-          <Text style={styles.logoText}>KB</Text>
+          <Text style={styles.logoText}>KG</Text>
         </LinearGradient>
       </Animated.View>
 
