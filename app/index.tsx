@@ -131,7 +131,7 @@ export default function SplashScreen() {
         >
           <Text style={styles.logoText}>KG</Text>
         </LinearGradient>
-      </Animated.View>
+      </Animated.View>ß
 
       {/* Name */}
       <Animated.View style={nameStyle}>

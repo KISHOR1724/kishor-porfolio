@@ -368,7 +368,7 @@ useEffect(() => {
                     },
                   ]}
                 >
-                  KB
+                  KG
                 </Text>
               </View>
             </LinearGradient>
